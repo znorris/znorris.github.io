@@ -1,0 +1,19 @@
+# Served at https://znorris.github.io/robots.txt
+#
+# This is the only place a robots.txt is read for this domain. A file committed
+# to a project repository lands under that project's path, which crawlers
+# ignore, so every project page on znorris.github.io is governed from here.
+
+User-agent: *
+Allow: /
+
+# The compensation calculator can produce a share link that carries the
+# visitor's own salary figures in the query string. Nothing links to one, so a
+# crawler should not reach one, but this states it outright. Note this is a
+# request rather than enforcement: it binds well-behaved crawlers only, and has
+# no effect on a service that fetches a pasted URL to build a link preview.
+Disallow: /calculators/*?c=
+Disallow: /calculators/*&c=
+
+Sitemap: https://znorris.github.io/sitemap.xml
+Sitemap: https://znorris.github.io/calculators/sitemap.xml
